@@ -1,1 +1,1 @@
-# Proyecto-Validando-hip-tesis-de-negocio-con-pruebas-estad-sticas
+# Proyecto-Validando-hipotesis-de-negocio-con-pruebas-estadisticas
