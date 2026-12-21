@@ -34,6 +34,7 @@ El dataset landing_experiment.csv cuenta con 40,000 registros completos (sin val
 
  Resultados Principales
  1. Comparación de Variantes (A vs. B)
+    
 | Métrica | Página A (Control) | Página B (Prueba) | Diferencia (B vs. A) | Prueba / Evidencia |
 | :--- | :--- | :--- | :--- | :--- |
 | Usuarios expuestos | 19,982 | 20,018 | +36 | Experimento balanceado |
